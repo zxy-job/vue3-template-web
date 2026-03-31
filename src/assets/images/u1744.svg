@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="496px" height="487px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="580.0874515304" y1="456.209041672936" x2="642.735381569177" y2="266.983852113736" id="LinearGradient218">
+      <stop id="Stop219" stop-color="#ffffff" offset="0" />
+      <stop id="Stop220" stop-color="#a0cfff" stop-opacity="0.717647058823529" offset="0.63" />
+      <stop id="Stop221" stop-color="#90c4f8" offset="1" />
+      <stop id="Stop222" stop-color="#67b3ff" stop-opacity="0.109803921568627" offset="1" />
+    </linearGradient>
+    <filter x="158px" y="265px" width="496px" height="487px" filterUnits="userSpaceOnUse" id="filter223">
+      <feOffset dx="5" dy="5" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.349019607843137 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget224">
+      <path d="M 158.5 276  A 10.5 10.5 0 0 1 169 265.5 L 633 265.5  A 10.5 10.5 0 0 1 643.5 276 L 643.5 731  A 10.5 10.5 0 0 1 633 741.5 L 169 741.5  A 10.5 10.5 0 0 1 158.5 731 L 158.5 276  Z " fill-rule="nonzero" fill="url(#LinearGradient218)" stroke="none" />
+      <path d="M 158.5 276  A 10.5 10.5 0 0 1 169 265.5 L 633 265.5  A 10.5 10.5 0 0 1 643.5 276 L 643.5 731  A 10.5 10.5 0 0 1 633 741.5 L 169 741.5  A 10.5 10.5 0 0 1 158.5 731 L 158.5 276  Z " stroke-width="1" stroke="#ffffff" fill="none" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -158 -265 )">
+    <use xlink:href="#widget224" filter="url(#filter223)" />
+    <use xlink:href="#widget224" />
+  </g>
+</svg>
